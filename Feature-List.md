@@ -5,6 +5,13 @@
 - Demo login and user authentication.
 - Users can browse the site without being authenticated, but some actions will be restricted.
 
+## Home Page
+
+- A CTA is displayed "Discover your next apartment"
+- A search bar appears
+- A random selection of properties is displayed after the Hero section
+  - Bonus: Using the user's IP, display a random selection based on a radius around the user's location.
+
 ## Apartments
 
 - Landlords can add their rental properties to the website.
@@ -19,11 +26,12 @@
 
 - Users can leave reviews on properties (rating + comment)
 - Average rating will be displayed for each property
-- Users can update their ratings and comments of the review
+- Users can update their ratings and comments on the review
 - Users can delete reviews
 
 ## Search
 
+- Users can enter a properties name or a location to search in a radius of
 - Users can browse locations in a radius around a location specified
 - Users can filter locations by single or multi-unit
 
@@ -32,9 +40,9 @@
 ### Saved (Bookmarks)
 
 - Users can save a property for easy navigation back to it later
-- Users can unsave the property from the property's page
-- Users can view all saved properties in a list page
-- Users can unsave a property in the list as well
+- Users can un-save the property from the property's page
+- Users can view all saved properties
+- Users can un-save a property in the list as well
 
 ### Amenities
 
