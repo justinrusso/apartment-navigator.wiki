@@ -1,5 +1,3 @@
-# Feature List
-
 ## User Accounts
 
 - Demo login and user authentication.
