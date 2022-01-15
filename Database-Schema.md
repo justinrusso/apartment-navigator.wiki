@@ -1,3 +1,5 @@
+## MVP Schema
+
 ```dbml
 Table users {
   id serial [pk, increment]
@@ -60,4 +62,9 @@ Table reviews {
   rating smallint [not null, note: '1-5']
   comment varchar [not null]
 }
+```
+
+## MVP + Bonus Schema
+
+```dbml
 ```
