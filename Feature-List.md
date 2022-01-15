@@ -18,7 +18,7 @@
   - Location
 - Properties can be categorized as single or multi-unit
 - Pricing for properties are tracked over time and displayed in a chart
-  - Multi-unit properties will display the average price in the chart for each unit type (1br 1bath, 2br 1 bath, 2br 2 bath)
+  - Multi-unit properties will display the average price in the chart for each unit type (studio, 1br, 2br, 3br, etc)
 - Floor plans can be displayed if one is provided
 - For the price listing, the range of prices (min - max) is displayed instead of the listing price.
   - Detailed pricing for multi-unit properties can be found on the properties page.
