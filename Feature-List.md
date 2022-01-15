@@ -8,10 +8,9 @@
 ## Home Page
 
 - A CTA is displayed "Discover your next apartment"
-- A random selection of properties is displayed after the Hero section
-  - Bonus: Using the user's IP, display a random selection based on a radius around the user's location.
+- All properties are displayed under the Hero section
 
-## Apartments
+## Properties
 
 - Landlords can add their rental properties to the website.
 - Properties contain the following details:
@@ -42,7 +41,9 @@
 - Users can browse locations in a radius around a location specified
 - Users can filter locations by single or multi-unit
 - A search bar appears with the CTA in the home page hero section
-- A search bar appears in the nav bar
+- A search bar appears in the navbar
+- On the home page, a random selection of properties is displayed after the Hero section
+  - Bonus: Using the user's IP, display a random selection based on a radius around the user's location.
 
 ### Saved (Bookmarks)
 
