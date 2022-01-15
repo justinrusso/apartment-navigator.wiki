@@ -42,6 +42,7 @@
 - A search bar appears in the navbar
 - On the home page, a random selection of properties is displayed after the Hero section
   - Bonus: Using the user's IP, display a random selection based on a radius around the user's location.
+- The search page contains a map with all search results displayed as markers on the map as well as in a list
 
 ### Saved (Bookmarks)
 
