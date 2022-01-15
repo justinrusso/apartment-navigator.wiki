@@ -8,19 +8,24 @@
 ## Home Page
 
 - A CTA is displayed "Discover your next apartment"
-- A search bar appears
 - A random selection of properties is displayed after the Hero section
   - Bonus: Using the user's IP, display a random selection based on a radius around the user's location.
 
 ## Apartments
 
 - Landlords can add their rental properties to the website.
+- Properties contain the following details:
+  - Display Name (optional)
+    - Location is displayed when not provided
+  - "Built in" date
+  - Location
 - Properties can be categorized as single or multi-unit
 - Pricing for properties are tracked over time and displayed in a chart
   - Multi-unit properties will display the average price in the chart for each unit type (1br 1bath, 2br 1 bath, 2br 2 bath)
 - Floor plans can be displayed if one is provided
 - For the price listing, the range of prices (min - max) is displayed instead of the listing price.
   - Detailed pricing for multi-unit properties can be found on the properties page.
+- Multi-unit properties will display the number of units available for rent & a month-month history of availability
 
 ## Reviews
 
@@ -29,13 +34,15 @@
 - Users can update their ratings and comments on the review
 - Users can delete reviews
 
-## Search
+## Bonus Features
+
+### Search
 
 - Users can enter a properties name or a location to search in a radius of
 - Users can browse locations in a radius around a location specified
 - Users can filter locations by single or multi-unit
-
-## Bonus Features
+- A search bar appears with the CTA in the home page hero section
+- A search bar appears in the nav bar
 
 ### Saved (Bookmarks)
 
