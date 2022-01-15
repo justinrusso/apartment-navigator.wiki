@@ -1,5 +1,7 @@
 ## MVP Schema
 
+![](https://github.com/justinrusso/apartment-navigator/blob/main/docs/images/db-schema-mvp.jpg?raw=true)
+
 ```dbml
 Table users {
   id serial [pk, increment]
@@ -65,6 +67,8 @@ Table reviews {
 ```
 
 ## MVP + Bonus Schema
+
+![](https://github.com/justinrusso/apartment-navigator/blob/main/docs/images/db-schema-with-bonus.jpg?raw=true)
 
 ```dbml
 Table users {
